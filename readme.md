@@ -1,51 +1,33 @@
-# Student Database Management System
+# Student record manager
 
-## Overview
-The **Student Database Management System** is a Python-based project designed to simplify student data management for educational institutions. It provides a menu-driven interface to manage records such as general student details, subjects, marks, and parental contact information. The system uses CSV files for secure and efficient data storage and retrieval.
+A Python command-line application for adding, displaying, searching and deleting student records. This academic project uses Python’s built-in `csv` module to show how file handling and menu-driven control flow work together.
 
-## Features
-- **Add Records**: Input and store student details, subjects, marks, and parent information.
-- **View Records**: Display stored data in an organized format.
-- **Search Records**: Locate specific student information across various categories.
-- **Update Records**: Modify existing student records with ease.
-- **Delete Records**: Remove outdated or unnecessary entries.
+## Run locally
 
-## Technologies Used
-- **Python**: Core programming language for the application.
-- **CSV File Handling**: Used for structured data storage and management.
-- **Modular Design**: Enables scalability and code reusability.
+Use Python 3 and a disposable working copy. The creation routines open their CSV files in write mode, which replaces existing rows. Use fictitious records only.
 
-## Getting Started
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/username/student-database-management-system.git
-   ```
-2. Navigate to the project directory:
-   ```bash
-   cd student-database-management-system
-   ```
-3. Run the Python script:
-   ```bash
-   python main.py
-   ```
-4. Follow the on-screen menu to interact with the system.
+```bash
+git clone https://github.com/dhyeysanghvi15/Student-DBMS.git
+cd Student-DBMS
+```
 
-## File Structure
-- **`main.py`**: Main script to run the program.
-- **`data/`**: Contains CSV files for data storage.
-- **`modules/`**: Holds Python scripts for individual functionalities.
+```bash
+python3 "comp project 12.py"
+```
 
-## Contributions
-Contributions are welcome! To contribute:
-1. Fork the repository.
-2. Create a new branch for your feature/bug fix:
-   ```bash
-   git checkout -b feature-name
-   ```
-3. Commit your changes and push them to your forked repository.
-4. Submit a pull request with a detailed description of your changes.
+Run from the repository root so the relative file paths resolve correctly. Start with the display menu, then search for a record and compare the result with its CSV row. Enter `0` at the main menu to exit.
 
+## How the data is organized
 
-## Acknowledgements
-- Developed as part of an academic Computer Science project.
-- Special thanks to mentors and collaborators for their guidance and support.
+| File | Contents |
+| --- | --- |
+| `studentgeneralinformation.csv` | Student names, grades, divisions and identifiers |
+| `studentsubjectinformation.csv` | Subject selections |
+| `studentmarkinformation.csv` | Marks |
+| `studentparentinformation.csv` | Parent information |
+
+[Read the Python implementation](comp%20project%2012.py) · [Project report](comp%20project%2012%20final.pdf)
+
+## Design limits
+
+CSV keeps the records easy to inspect. The application relies on the operator to maintain consistency across files. A multi-user version would need access controls, transactional writes and input validation.
